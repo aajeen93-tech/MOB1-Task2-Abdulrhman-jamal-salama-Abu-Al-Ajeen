@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_background">#1A191E</color>
+    <color name="card_surface">#4A4750</color>
+    <color name="card_stroke">#635F6B</color>
+    <color name="text_primary">#F4F2F7</color>
+    <color name="text_secondary">#D6D2DC</color>
+    <color name="header_text">#FFFFFF</color>
+    <color name="accent_warm">#CFA987</color>
+</resources>

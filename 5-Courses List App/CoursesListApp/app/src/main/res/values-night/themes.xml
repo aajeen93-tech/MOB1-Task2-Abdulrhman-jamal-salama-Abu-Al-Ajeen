@@ -1,0 +1,9 @@
+<resources>
+    <style name="Base.Theme.CoursesListApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_warm</item>
+        <item name="android:statusBarColor">@color/screen_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.CoursesListApp" parent="Base.Theme.CoursesListApp" />
+</resources>
