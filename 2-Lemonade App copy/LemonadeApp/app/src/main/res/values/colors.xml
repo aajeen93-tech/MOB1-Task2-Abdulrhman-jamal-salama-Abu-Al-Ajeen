@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="screen_background">#FAF8F6</color>
+    <color name="top_bar_yellow">#F2D94E</color>
+    <color name="top_bar_text">#1C1B1F</color>
+    <color name="frame_mint">#C9E8D9</color>
+    <color name="text_primary">#2A2623</color>
+</resources>

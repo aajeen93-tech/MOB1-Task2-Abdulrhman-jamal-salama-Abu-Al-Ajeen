@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/screen_background">
+
+    <!-- Top Bar -->
+    <TextView
+        android:id="@+id/topBarTitle"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@color/top_bar_yellow"
+        android:gravity="center"
+        android:text="@string/app_name"
+        android:textColor="@color/top_bar_text"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Center Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:id="@+id/lemonImage"
+            android:layout_width="190dp"
+            android:layout_height="190dp"
+            android:background="@drawable/lemon_frame"
+            android:clickable="true"
+            android:contentDescription="@string/lemon_content_desc"
+            android:focusable="true"
+            android:padding="20dp"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:id="@+id/instructionText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:gravity="center"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/themeButton"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="@string/toggle_theme" />
+    </LinearLayout>
+
+</LinearLayout>

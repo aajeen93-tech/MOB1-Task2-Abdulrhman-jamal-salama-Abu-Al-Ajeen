@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Courses</string>
+    <string name="toggle_theme">Toggle Theme</string>
+    <string name="course_image_desc">Course cover image</string>
+    <string name="course_icon_desc">Lessons icon</string>
+
+    <string name="course_ai">Artificial Intelligence &amp; Deep Learning</string>
+    <string name="course_android">Android Java Development</string>
+    <string name="course_web">Full-Stack Web Development</string>
+    <string name="course_unity">Unity 3D &amp; C# Game Development</string>
+    <string name="course_blender">Blender 3D Modeling</string>
+    <string name="course_sql">Relational Databases</string>
+    <string name="course_networks">Computer Networks</string>
+    <string name="course_os">Operating Systems</string>
+    <string name="course_ds">Data Structures &amp; Algorithms</string>
+    <string name="course_uiux">UI/UX Prototyping</string>
+    <string name="course_cloud">Cloud &amp; DevOps</string>
+    <string name="course_photo">Visual Storytelling &amp; Photography</string>
+    <string name="course_physics">Game Physics</string>
+    <string name="course_embedded">Embedded &amp; Energy</string>
+</resources>

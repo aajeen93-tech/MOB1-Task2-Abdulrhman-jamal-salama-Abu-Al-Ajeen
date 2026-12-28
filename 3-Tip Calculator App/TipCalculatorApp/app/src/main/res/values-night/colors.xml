@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_background">#181412</color>
+    <color name="input_fill">#382529</color>
+    <color name="input_stroke">#E5A9B5</color>
+    <color name="text_primary">#F5EFE6</color>
+    <color name="icon_tint">#E8D5D9</color>
+    <color name="switch_track">#4A3A3E</color>
+    <color name="switch_thumb">#E5A9B5</color>
+</resources>
